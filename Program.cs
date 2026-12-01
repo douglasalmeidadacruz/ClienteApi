@@ -1,14 +1,26 @@
-
+using ClienteApi.Model;
 using ClienteApi.Data;
+using ClienteApi.Repositories;
+using ClienteApi.Services;
 
-var builder = WebApplication.CreateBuilder(args);
+WebApplicationBuilder builder =
+WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
-
 builder.Services.AddSingleton<ConexaoBanco>();
+builder.Services.AddScoped<ClienteRepository>();
+builder.Services.AddScoped<ClienteService>();
 
-var app = builder.Build();
+await using WebApplication app = builder.Build();
 
 app.MapControllers();
 
-app.Run();
+await app.StartAsync();
+
+
+Console.WriteLine();
+Console.WriteLine("Listar clientes: http://localhost:5128/api/clientes");
+Console.WriteLine("http://localhost:5128/api/conexao/testar");
+
+
+await app.WaitForShutdownAsync();

@@ -22,7 +22,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll": {
             "assemblyVersion": "10.0.14.0",
-            "fileVersion": "10.0.1426.52326"
+            "fileVersion": "10.0.1426.52326",
+            "localPath": "Microsoft.AspNetCore.OpenApi.dll"
           }
         }
       },
@@ -30,7 +31,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018"
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
           }
         }
       },
@@ -42,7 +44,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018"
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
           }
         }
       },
@@ -50,7 +53,8 @@
         "runtime": {
           "lib/net8.0/Microsoft.OpenApi.dll": {
             "assemblyVersion": "2.12.2.0",
-            "fileVersion": "2.12.2.0"
+            "fileVersion": "2.12.2.0",
+            "localPath": "Microsoft.OpenApi.dll"
           }
         }
       },
@@ -62,7 +66,8 @@
         "runtime": {
           "lib/net10.0/Npgsql.dll": {
             "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.0.0"
+            "fileVersion": "11.0.0.0",
+            "localPath": "Npgsql.dll"
           }
         }
       },
@@ -70,7 +75,8 @@
         "runtime": {
           "lib/net10.0/System.Diagnostics.DiagnosticSource.dll": {
             "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018"
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Diagnostics.DiagnosticSource.dll"
           }
         }
       }
